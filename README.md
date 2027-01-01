@@ -1,5 +1,3 @@
-# Random Access Memory
-
 A collection of random facts and useful information about tech.
 ---
 
